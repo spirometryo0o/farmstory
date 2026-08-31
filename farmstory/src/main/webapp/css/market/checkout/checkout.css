@@ -1,0 +1,292 @@
+main {
+    min-height: 920.75px;
+}
+
+/* 메인 내용 - 내용 */
+    .main-content {
+        position: relative;
+        min-height: 743px;
+    }
+	
+	/* checkTable */
+	#checkTable {
+		width: 762px;
+		border-spacing: 0;
+		border-top: 1px solid #111111;
+		border-bottom: 1px solid #111111;
+	}
+	
+	#checkTable th {
+		height: 38px;
+		border-bottom: 1px solid #EEEEEE;
+		background-color: #E5ECEF;
+	}
+	
+	#checkTable th:nth-of-type(1) {
+		width: 80px;
+	}
+	
+	#checkTable th:nth-of-type(2) {
+		width: 76.19px;
+	}
+	
+	#checkTable th:nth-of-type(3) {
+		width: 224.88px;
+	}
+	
+	#checkTable th:nth-of-type(4) {
+		width: 76.19px;
+	}
+	
+	#checkTable th:nth-of-type(5) {
+		width: 76.19px;
+	}
+	
+	#checkTable th:nth-of-type(6) {
+		width: 76.19px;
+	}
+	
+	#checkTable th:nth-of-type(7) {
+		width: 76.19px;
+	}
+	
+	#checkTable th:nth-of-type(8) {
+		width: 76.19px;
+	}
+	
+	#checkTable td {
+		height: 85px;
+		text-align: center;
+		border-bottom: 1px solid #EEEEEE;
+	}
+	
+	
+
+
+  
+
+    /* 주문정보 입력 테이블 */
+    .main-content > section > h3 {
+    	margin-top: 20px;
+    }
+    #orderForm > table {
+    	display: inline-block;
+        width:447.19px;
+        height: 440.75px;
+        border-top: 1px solid #BE0808;
+        border-collapse: collapse;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(1) {
+        height: 41px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) {
+        width: 105.19px;
+        height: 41px;
+        background-color: #F7F7F7;
+        border-bottom: 1px solid #D7D7D7;
+        padding-left: 10px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) {
+        width: 342px;
+        height: 41px;
+        border-bottom: 1px solid #D7D7D7;
+        padding-left: 10px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(2) {
+        height: 41px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) {
+        width: 105.19px;
+        height: 41px;
+        background-color: #F7F7F7;
+        border-bottom: 1px solid #D7D7D7;
+        padding-left: 10px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(2) > td:nth-of-type(2) {
+        width: 342px;
+        height: 41px;
+        border-bottom: 1px solid #D7D7D7;
+        padding-left: 10px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(3) {
+        height: 59px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(3) > td:nth-of-type(1) {
+        width: 105.19px;
+        background-color: #F7F7F7;
+        border-bottom: 1px solid #D7D7D7;
+        padding-left: 10px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(3) > td:nth-of-type(2) {
+        width: 342px;
+        border-bottom: 1px solid #D7D7D7;
+        padding-left: 10px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(3) > td:nth-of-type(2) > button {
+        margin-left: 3px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(4) {
+        height: 41px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(4) > td:nth-of-type(1) {
+        width: 105.19px;
+        background-color: #F7F7F7;
+        border-bottom: 1px solid #D7D7D7;
+        padding-left: 10px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(4) > td:nth-of-type(2) {
+        width: 342px;
+        border-bottom: 1px solid #D7D7D7;
+        padding-left: 10px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(5) {
+        height: 41px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(5) > td:nth-of-type(1) {
+        width: 105.19px;
+        background-color: #F7F7F7;
+        border-bottom: 1px solid #D7D7D7;
+        padding-left: 10px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(5) > td:nth-of-type(2) {
+        width: 342px;
+        border-bottom: 1px solid #D7D7D7;
+        padding-left: 10px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(6) {
+        height: 85.75px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(6) > td:nth-of-type(1) {
+        width: 105.19px;
+        background-color: #F7F7F7;
+        border-bottom: 1px solid #D7D7D7;
+        padding-left: 10px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(6) > td:nth-of-type(2) {
+        width: 342px;
+        border-bottom: 1px solid #D7D7D7;
+        padding-left: 10px;
+    }
+
+
+    #orderForm > table > tbody > tr:nth-of-type(6) > td:nth-of-type(2) > img {
+        position: relative;
+        top: 2px;
+        margin-left: 4px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(6) > td:nth-of-type(2) > input:nth-of-type(2) {
+        margin-top: 2px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(6) > td:nth-of-type(2) > input:nth-of-type(3) {
+        margin-top: 2px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(7) {
+        height: 44px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(7) > td:nth-of-type(1) {
+        width: 105.19px;
+        background-color: #F7F7F7;
+        border-bottom: 1px solid #D7D7D7;
+        padding-left: 10px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(7) > td:nth-of-type(2) {
+        width: 342px;
+        border-bottom: 1px solid #D7D7D7;
+        padding-left: 10px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(8) {
+        height: 87px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(8) > td:nth-of-type(1) {
+        width: 105.19px;
+        background-color: #F7F7F7;
+        border-bottom: 1px solid #D7D7D7;
+        padding-left: 10px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(8) > td:nth-of-type(2) {
+        width: 342px;
+        border-bottom: 1px solid #D7D7D7;
+        padding-left: 10px;
+    }
+
+    #orderForm > table > tbody > tr:nth-of-type(8) > td:nth-of-type(2) > input {
+        width: 322px;
+        height: 62px;
+    }
+
+
+    /* 주문정보 */
+    #orderForm > div {
+    	float: right;
+        width: 304.8px;
+        height: 262px;
+        border: 1px solid #D7D7D7;
+
+    }
+
+    #orderForm > div > table {
+        width: 290.8px;
+        height: 201px;
+        border-top: 1px solid #111111;
+        border-bottom: 1px solid #111111;
+        border-collapse: collapse;
+        margin-top: 7px;
+        margin-left: 7px;
+    }
+
+    #orderForm > div > table > tbody > tr > td:nth-of-type(1) {
+        width: 65%;
+        padding-left: 20px;
+
+    }
+
+    #orderForm > div > table > tbody > tr > td:nth-of-type(2) {
+        width: 35%;
+    }
+
+    #orderForm > div > table > tbody > tr:nth-of-type(7) > td:nth-of-type(2) {
+        color: #C20A0A;
+        font-size: 700;
+    }
+
+    #btnSubmitOrder {
+        width:290.8px;
+        height: 37px;
+        background-color: #960D1A;
+        color: #FFFFFF;
+        text-align: center;
+        line-height: 37px;
+        margin-top: 7px;
+        margin-left: 7px;
+        border: 0;
+    }
+

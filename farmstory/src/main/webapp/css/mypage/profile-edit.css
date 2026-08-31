@@ -1,0 +1,138 @@
+/* 메인 내용 */
+.main-content {
+    width: 780px;
+    margin-left: 28px;
+}
+
+.main-content-header {
+    position: relative;
+    height: 40px;
+    border-bottom: 1px solid #cfcfcf;
+    margin-bottom: 28px;
+}
+
+.main-content-header > img {
+    margin-top: 6px;
+}
+
+.sub_nav_tit {
+    position: absolute;
+    right: 0;
+    top: 14px;
+    font-size: 11px;
+    color: #999;
+}
+
+.sub_nav_select {
+    color: #7bae00;
+    font-weight: bold;
+}
+
+/* 프로필 수정 */
+.profile-edit {
+    width: 100%;
+    font-size: 12px;
+}
+
+.table-title {
+    margin: 0 0 6px 0;
+    font-size: 12px;
+    color: #333;
+}
+
+/* 테이블 */
+.user_modify1,
+.user_modify2 {
+    width: 100%;
+    border-collapse: collapse;
+    border-top: 2px solid #111;
+    border-bottom: 1px solid #111;
+    margin-bottom: 18px;
+}
+
+.user_modify1 td,
+.user_modify2 td {
+    height: 35px;
+    border: 1px solid #ddd;
+    padding: 6px 10px;
+    vertical-align: middle;
+}
+
+.user_modify1 td:first-child,
+.user_modify2 td:first-child {
+    width: 100px;
+    background: #f5f8f9;
+    color: #0b5d7a;
+    font-weight: bold;
+}
+
+/* 입력창 */
+.user_modify1 input,
+.user_modify2 input {
+    width: 160px;
+    height: 21px;
+    border: 1px solid #ddd;
+    background: #f7f7f7;
+    padding-left: 6px;
+    font-size: 12px;
+    box-sizing: border-box;
+}
+
+.user_modify2 input[name="address"],
+.user_modify2 input[name="detailAddress"] {
+    width: 350px;
+    margin-top: 4px;
+}
+
+/* 이미지 버튼 */
+.img-btn {
+    border: none;
+    background: none;
+    padding: 0;
+    margin-left: 4px;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+.img-btn img {
+    vertical-align: middle;
+}
+
+/* 탈퇴 버튼 */
+.btn-withdraw {
+    border: none;
+    background: #e33b3b;
+    color: #fff;
+    font-size: 12px;
+    padding: 5px 9px;
+    cursor: pointer;
+}
+
+/* 하단 버튼 */
+.btn-area {
+    text-align: right;
+    margin-top: -6px;
+}
+
+.btn-cancel,
+.btn-modify {
+    height: 30px;
+    border: 1px solid #ccc;
+    background: #fff;
+    color: #333;
+    font-size: 12px;
+    padding: 0 12px;
+    cursor: pointer;
+}
+
+.btn-modify {
+    margin-left: 4px;
+}
+
+/* footer가 main 아래로 자연스럽게 내려가게 */
+footer {
+    clear: both;
+    position: relative;
+    margin-top: 40px;
+    border-top: 1px solid #cfc5a8;
+}
